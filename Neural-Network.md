@@ -1,3 +1,28 @@
 To implement my neural network I was able to utilize the library torch.nn. Using this library makes working with neural networks fairly easy. I will now walk through how I implemented a neural network and the reasoning behind my choices.
-
+<details>
+<summary>Creating Neural Network</summary>
 1. The first thing that must be done is to extend nn.module as shown below: 
+
+![image](https://user-images.githubusercontent.com/54910993/101966727-dd861180-3be6-11eb-9dbc-31de30d58629.png)
+
+2. Next we have to specify the input size, which is how many inputs our neural network will be receiving, for us it is 8, and our output size, which is how many possible actions our neural network can choose from, which in our case is 4 (north, south, east, and west). These two will act as the size for our input layer and our output layer. 
+
+![image](https://user-images.githubusercontent.com/54910993/101966838-55543c00-3be7-11eb-8adf-ddd6a329e575.png)
+
+3. To finish creating our neural network, we now must link the input layer to our hidden layer and our hidden layer to our output layer. We must choose the type of weight we want to add to our layers. I chose linear, because the algorithm gave the best results with it and we need to choose the number of neurons in our hidden layer. I chose 30 because it gave the best results, this is something that you have to test to get correct.
+
+![image](https://user-images.githubusercontent.com/54910993/101966838-55543c00-3be7-11eb-8adf-ddd6a329e575.png)
+
+</details>
+
+Now that we have our neural network built, we need to create our activation function. This function combines the weights from each neuron that is attached to another neuron. The weights are the only variable the neural network is allowed to change. The goal is to have perfect weights, which would allow the algorithm to determine the best action in every possible state.
+<details>
+<summary>Q-Values</summary>
+1. This is relatively simple task, we use the torch.nn.functional.relu function, which creates weights between one layer to another. 
+
+![image](https://user-images.githubusercontent.com/54910993/101967591-1d4df880-3be9-11eb-91e3-62cbf4d7152f.png)
+</details>
+
+We have no successfully created a neural network!
+
+
