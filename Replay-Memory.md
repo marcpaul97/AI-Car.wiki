@@ -1,7 +1,7 @@
 Here we will explain how to make a replay memory for our car. The replay memory is important, because it is the object that stores all of the previous states, actions, and rewards.
 
-<details>
-<summary>Replay Memory</summary>
+
+ <summary><h1 align="center">Replay Memory</h1></summary>
 
 1. The first thing we must do implement an init def with capacity, which is the number of previous states we want the algorithm to reference from and the memory, which is what we want to store the previous states in.
 
@@ -15,5 +15,5 @@ Here we will explain how to make a replay memory for our car. The replay memory 
 
 ![image](https://user-images.githubusercontent.com/54910993/101968190-d6153700-3beb-11eb-9a83-b131a5648976.png)
 
-</details>
+
 We have now created our Replay Memory class!
