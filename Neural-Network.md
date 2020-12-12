@@ -7,11 +7,16 @@ To implement my neural network I was able to utilize the library torch.nn. Using
 
 2. Next we have to specify the input size, which is how many inputs our neural network will be receiving, for us it is 8, and our output size, which is how many possible actions our neural network can choose from, which in our case is 4 (north, south, east, and west). These two will act as the size for our input layer and our output layer. 
 
-![image](https://user-images.githubusercontent.com/54910993/101966838-55543c00-3be7-11eb-8adf-ddd6a329e575.png)
+![image](https://user-images.githubusercontent.com/54910993/101967672-7cac0880-3be9-11eb-89c2-0b9c47733a47.png)
 
 3. To finish creating our neural network, we now must link the input layer to our hidden layer and our hidden layer to our output layer. We must choose the type of weight we want to add to our layers. I chose linear, because the algorithm gave the best results with it and we need to choose the number of neurons in our hidden layer. I chose 30 because it gave the best results, this is something that you have to test to get correct.
 
-![image](https://user-images.githubusercontent.com/54910993/101966838-55543c00-3be7-11eb-8adf-ddd6a329e575.png)
+![image](https://user-images.githubusercontent.com/54910993/101967630-525a4b00-3be9-11eb-8510-73f8a53d2dc5.png)
+
+Our neural network class has now been made! It should look like:
+
+![image](https://user-images.githubusercontent.com/54910993/101967706-a36a3f00-3be9-11eb-8ddc-000f1e1977d7.png)
+
 
 </details>
 
