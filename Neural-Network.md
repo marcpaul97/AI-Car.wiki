@@ -1,3 +1,9 @@
+![1_3fA77_mLNiJTSgZFhYnU0Q@2x](https://user-images.githubusercontent.com/54910993/102025201-7b531b00-3d64-11eb-84a6-c55002003bda.png)
+
+<p align = "center" >Image of a neural network by Ksenia Sorokina</p>
+
+
+
 To implement my neural network I was able to utilize the library torch.nn. Using this library makes working with neural networks fairly easy. I will now walk through how I implemented a neural network and the reasoning behind my choices.
 <details>
 <summary>Creating Neural Network</summary>
